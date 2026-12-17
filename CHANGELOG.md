@@ -1,3 +1,12 @@
+## PlayPatches 7 — 0.13.0
+
+### Crafting
+
+- Restore sticks in Valhelsia Furniture recipes and their Every Compat variants.
+- Generate Woodworks chests, ladders and bookshelves for ancient, azalea and blossom wood.
+
+---
+
 ## PlayPatches 7 — 0.12.0
 
 ### Texture atlas
