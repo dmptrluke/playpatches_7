@@ -18,7 +18,11 @@ Thermal Innovation’s Alchemical Quiver consumes one arrow and 50 mB of potion 
 
 ### Cave placement
 
-PlayPack places Glimmering Weald and YUNG’s caves directly in Terralith. The separate cave loader makes TerraBlender optional for the pinned YUNG’s Cave Biomes 2.0.5 JAR on Forge 47.4.28. PlayPatches skips region registration when TerraBlender is absent.
+PlayPack places Glimmering Weald and YUNG’s caves directly in Terralith. PlayPatches Early Loader makes TerraBlender optional for the pinned YUNG’s Cave Biomes 2.0.5 JAR on Forge 47.4.28. PlayPatches skips region registration when TerraBlender is absent.
+
+### Cave creepers
+
+Desert Creepers in Lost Caves and Snowy Creepers in Frosted Caves use normal monster spawning rules. Creeper Overhaul’s surface restrictions still apply elsewhere.
 
 ### Alchemist’s Cauldron
 
@@ -50,6 +54,6 @@ PlayPatches excludes Quark’s Stonelings and Toretoises from spawn rolls above 
 
 ## Building
 
-Run `./gradlew build` with JDK 17. The pack uses the mod in `build/libs/` and the matching Forge service in `build/cave-loader/`.
+Run `./gradlew build` with JDK 17. The pack uses the mod in `build/libs/` and the matching PlayPatches Early Loader in `build/early-loader/`.
 
 Keep each mixin focused on one fix and register it in `src/main/resources/playpatches.mixins.json`. Use the `client` list for client-only patches.

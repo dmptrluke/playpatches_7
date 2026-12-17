@@ -74,7 +74,7 @@ jobs:
           name: PlayPatches-7
           path: |
             build/libs/*.jar
-            build/cave-loader/*.jar
+            build/early-loader/*.jar
           if-no-files-found: error
 
   publish-github:
@@ -96,7 +96,7 @@ jobs:
           github-tag: ${{ github.ref_name }}
           files: |
             dist/libs/*.jar
-            dist/cave-loader/*.jar
+            dist/early-loader/*.jar
           name: PlayPatches 7 ${{ needs.build.outputs.version }}
           version: ${{ needs.build.outputs.version }}
           version-type: ${{ needs.build.outputs.channel }}
@@ -128,7 +128,7 @@ jobs:
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           files: |
             dist/libs/*.jar
-            dist/cave-loader/*.jar
+            dist/early-loader/*.jar
           name: PlayPatches 7 ${{ needs.build.outputs.version }}
           version: ${{ needs.build.outputs.version }}
           version-type: ${{ needs.build.outputs.channel }}

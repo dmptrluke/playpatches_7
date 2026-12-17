@@ -57,17 +57,17 @@ jar {
 
 // Forge discovers dependency locators before it loads regular mods.
 sourceSets {
-    caveLoader {
+    earlyLoader {
         compileClasspath = sourceSets.main.compileClasspath
     }
 }
 
-tasks.register('caveLoaderJar', Jar) {
-    archiveBaseName = 'playpatches-cave-loader'
-    destinationDirectory = layout.buildDirectory.dir('cave-loader')
-    from sourceSets.caveLoader.output
+tasks.register('earlyLoaderJar', Jar) {
+    archiveBaseName = 'playpatches-early-loader'
+    destinationDirectory = layout.buildDirectory.dir('early-loader')
+    from sourceSets.earlyLoader.output
     preserveFileTimestamps = false
     reproducibleFileOrder = true
 }
 
-assemble.dependsOn caveLoaderJar
+assemble.dependsOn earlyLoaderJar

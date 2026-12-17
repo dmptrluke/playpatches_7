@@ -1,3 +1,12 @@
+## PlayPatches 7 — 0.11.0
+
+### Caves
+
+- Allow Desert Creepers in Lost Caves and Snowy Creepers in Frosted Caves under normal monster spawning rules. Keep their surface requirements elsewhere.
+- Rename the cave loader to PlayPatches Early Loader. Replace the old loader JAR when updating manually.
+
+---
+
 ## PlayPatches 7 — 0.10.0
 
 ### Cave placement

@@ -1,4 +1,4 @@
-package com.dmptr.caveloader;
+package com.dmptr.earlyloader;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -19,7 +19,7 @@ public final class CaveDependencyLocator implements IDependencyLocator {
 
     @Override
     public String name() {
-        return "PlayPatches cave loader";
+        return "PlayPatches Early Loader";
     }
 
     @Override
