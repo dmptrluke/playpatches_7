@@ -38,6 +38,10 @@ Mantle uses its fallback fluid shader while an Oculus shader pack is active. Thi
 
 PlayPatches indexes client assets by namespace so Minecraft can list them without scanning the entire ZIP each time. The index preserves entry order and clears when the pack closes.
 
+### Texture atlas
+
+PlayPatches skips item sprites for absent mods in Modded Omelet, Modded Gallery Compat, Standardized Ingots, Banner Pattern Clarity and RFTools Reworked. It also skips block sprites for absent RFTools modules. The filter matches ZIP and folder names by prefix.
+
 ### Monster spawning
 
 PlayPatches excludes Quark’s Stonelings and Toretoises from spawn rolls above their configured height limits. Sky Slimes and Ender Slimes from Tinkers’ Construct remain eligible only on suitable blocks. Spawn weights, group sizes and mob caps stay unchanged.

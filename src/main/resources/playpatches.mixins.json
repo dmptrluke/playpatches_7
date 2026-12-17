@@ -22,7 +22,8 @@
   "client": [
     "client.ControlSenderMixin",
     "client.FilePackResourcesMixin",
-    "client.MantleShadersMixin"
+    "client.MantleShadersMixin",
+    "client.ResourcePackSpriteMixin"
   ],
   "injectors": {
     "defaultRequire": 1

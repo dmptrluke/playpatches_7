@@ -1,3 +1,12 @@
+## PlayPatches 7 — 0.12.0
+
+### Texture atlas
+
+- Skip item sprites for absent mods in Modded Omelet, Modded Gallery Compat, Standardized Ingots, Banner Pattern Clarity and RFTools Reworked. Apply the same filter to RFTools Reworked block sprites.
+- Match ZIP and folder names by prefix so version changes keep the filter active.
+
+---
+
 ## PlayPatches 7 — 0.11.0
 
 ### Caves
