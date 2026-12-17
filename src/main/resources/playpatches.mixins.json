@@ -7,6 +7,7 @@
     "AlchemistCauldronMixin",
     "AllurementEventsMixin",
     "AutumnityEventsMixin",
+    "CaveModulesMixin",
     "FluidContainerItemAugmentableMixin",
     "KegBlockEntityMixin",
     "KegPouringRecipeAccessor",

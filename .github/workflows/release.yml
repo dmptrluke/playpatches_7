@@ -72,7 +72,9 @@ jobs:
       - uses: actions/upload-artifact@v6
         with:
           name: PlayPatches-7
-          path: build/libs/*.jar
+          path: |
+            build/libs/*.jar
+            build/cave-loader/*.jar
           if-no-files-found: error
 
   publish-github:
@@ -92,7 +94,9 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           github-tag: ${{ github.ref_name }}
-          files: dist/*.jar
+          files: |
+            dist/libs/*.jar
+            dist/cave-loader/*.jar
           name: PlayPatches 7 ${{ needs.build.outputs.version }}
           version: ${{ needs.build.outputs.version }}
           version-type: ${{ needs.build.outputs.channel }}
@@ -122,7 +126,9 @@ jobs:
         with:
           modrinth-id: ${{ vars.MODRINTH_PROJECT_ID }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          files: dist/*.jar
+          files: |
+            dist/libs/*.jar
+            dist/cave-loader/*.jar
           name: PlayPatches 7 ${{ needs.build.outputs.version }}
           version: ${{ needs.build.outputs.version }}
           version-type: ${{ needs.build.outputs.channel }}

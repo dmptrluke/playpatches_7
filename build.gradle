@@ -30,7 +30,6 @@ dependencies {
     compileOnly 'com.github.bawnorton.mixinsquared:mixinsquared-common:0.3.9'
     compileOnly fg.deobf('maven.modrinth:allurement:qc1hOxYD')
     compileOnly fg.deobf('maven.modrinth:autumnity:F0pPtIPH')
-    compileOnly fg.deobf('maven.modrinth:blueprint:ZQKDh6gd')
     compileOnly fg.deobf('maven.modrinth:mantle:WWRIIbP8')
     compileOnly fg.deobf('maven.modrinth:mekanism:uxe1WQp4')
     compileOnly fg.deobf('maven.modrinth:oculus:iQ1SwGc3')
@@ -55,3 +54,20 @@ jar {
     )
     finalizedBy 'reobfJar'
 }
+
+// Forge discovers dependency locators before it loads regular mods.
+sourceSets {
+    caveLoader {
+        compileClasspath = sourceSets.main.compileClasspath
+    }
+}
+
+tasks.register('caveLoaderJar', Jar) {
+    archiveBaseName = 'playpatches-cave-loader'
+    destinationDirectory = layout.buildDirectory.dir('cave-loader')
+    from sourceSets.caveLoader.output
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+assemble.dependsOn caveLoaderJar

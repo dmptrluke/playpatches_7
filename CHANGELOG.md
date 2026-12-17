@@ -1,3 +1,12 @@
+## PlayPatches 7 — 0.10.0
+
+### Cave placement
+
+- Support YUNG's Cave Biomes 2.0.5 without TerraBlender on Forge 47.4.28. Install the matching cave loader alongside PlayPatches for this setup.
+- Remove the Blueprint provider for Glimmering Weald. PlayPack 7 now places it directly in Terralith.
+
+---
+
 ## PlayPatches 7 — 0.9.0
 
 ### Brewing

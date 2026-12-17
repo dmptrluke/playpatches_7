@@ -16,9 +16,9 @@ Spellblade in Construct’s Casting clears a target’s damage immunity only whe
 
 Thermal Innovation’s Alchemical Quiver consumes one arrow and 50 mB of potion per infused shot, even with Infinity. Infinity still applies to ordinary shots. The quiver accepts the Alchemical Extender and rejects the Alchemical Amplifier.
 
-### Glimmering Weald
+### Cave placement
 
-Quark’s Glimmering Weald generates in parts of Terralith’s Deep Caves below Y −16, making it reachable for Adventuring Time. The `playpatches:original_with_weald` provider keeps Blueprint’s surface biome selection intact.
+PlayPack places Glimmering Weald and YUNG’s caves directly in Terralith. The separate cave loader makes TerraBlender optional for the pinned YUNG’s Cave Biomes 2.0.5 JAR on Forge 47.4.28. PlayPatches skips region registration when TerraBlender is absent.
 
 ### Alchemist’s Cauldron
 
@@ -50,6 +50,6 @@ PlayPatches excludes Quark’s Stonelings and Toretoises from spawn rolls above 
 
 ## Building
 
-Run `./gradlew build` with JDK 17.
+Run `./gradlew build` with JDK 17. The pack uses the mod in `build/libs/` and the matching Forge service in `build/cave-loader/`.
 
 Keep each mixin focused on one fix and register it in `src/main/resources/playpatches.mixins.json`. Use the `client` list for client-only patches.
