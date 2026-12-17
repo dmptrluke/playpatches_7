@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.dmptr.playpatches.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AlchemistCauldronMixin",
+    "AllurementEventsMixin",
+    "AutumnityEventsMixin",
+    "FluidContainerItemAugmentableMixin",
+    "KegBlockEntityMixin",
+    "KegPouringRecipeAccessor",
+    "PotionQuiverAccessor",
+    "PotionQuiverItemWrapperMixin",
+    "RadiationManagerMixin",
+    "SpellbladeModifierMixin",
+    "ToolAttackContextMixin",
+    "WindsweptSnowLayerMixin"
+  ],
+  "client": [
+    "client.ControlSenderMixin",
+    "client.FilePackResourcesMixin",
+    "client.MantleShadersMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

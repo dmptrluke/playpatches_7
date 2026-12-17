@@ -1,0 +1,57 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+group = 'com.dmptr.playpatches'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+}
+
+repositories {
+    maven {
+        url = 'https://maven.bawnorton.com/releases'
+        content { includeGroup 'com.github.bawnorton.mixinsquared' }
+    }
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+
+configurations {
+    createJetpack
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
+    compileOnly 'com.github.bawnorton.mixinsquared:mixinsquared-common:0.3.9'
+    compileOnly fg.deobf('maven.modrinth:allurement:qc1hOxYD')
+    compileOnly fg.deobf('maven.modrinth:autumnity:F0pPtIPH')
+    compileOnly fg.deobf('maven.modrinth:blueprint:ZQKDh6gd')
+    compileOnly fg.deobf('maven.modrinth:mantle:WWRIIbP8')
+    compileOnly fg.deobf('maven.modrinth:mekanism:uxe1WQp4')
+    compileOnly fg.deobf('maven.modrinth:oculus:iQ1SwGc3')
+    compileOnly fg.deobf('maven.modrinth:quark:DijQLauD')
+    compileOnly fg.deobf('maven.modrinth:tinkers-construct:Fv0zTUuh')
+
+    // Compile against the Flight Lib version bundled with Create Jetpack.
+    createJetpack 'maven.modrinth:create-jetpack:Ft2vxKG4'
+    compileOnly files(provider {
+        zipTree(configurations.createJetpack.singleFile).matching {
+            include 'META-INF/jarjar/flightlib-forge-*.jar'
+        }.singleFile
+    })
+}
+
+jar {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    manifest.attributes(
+        'Implementation-Version': project.version,
+        'MixinConfigs': 'playpatches.mixins.json'
+    )
+    finalizedBy 'reobfJar'
+}

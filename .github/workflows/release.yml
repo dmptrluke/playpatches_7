@@ -1,0 +1,132 @@
+name: Build and release
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      version: ${{ steps.metadata.outputs.version }}
+      channel: ${{ steps.metadata.outputs.channel }}
+      notes: ${{ steps.metadata.outputs.notes }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_type == 'tag' && github.ref || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Read release tag
+        if: github.ref_type == 'tag'
+        id: metadata
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+          import subprocess
+          import uuid
+
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).removesuffix("\n")
+
+          tag = os.environ["GITHUB_REF_NAME"]
+          ref = os.environ["GITHUB_REF"]
+          match = re.fullmatch(r"v(\d+\.\d+\.\d+(?:-(alpha|beta|rc)\.\d+)?)", tag)
+          if not match or git("cat-file", "-t", ref) != "tag":
+              raise SystemExit(f"Expected an annotated release tag, got {tag}")
+          if git("rev-parse", "HEAD") != git("rev-parse", os.environ["GITHUB_SHA"] + "^{commit}"):
+              raise SystemExit("Checked-out commit does not match the triggering commit")
+
+          version, suffix = match.groups()
+          channel = "beta" if suffix == "rc" else suffix or "release"
+          contents, signature = git("for-each-ref", "--format=%(contents)%00%(contents:signature)", ref).split("\0", 1)
+          notes = contents.removesuffix(signature).strip()
+          delimiter = uuid.uuid4().hex
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"version={version}\nchannel={channel}", file=output)
+              print(f"notes<<{delimiter}\n{notes}\n{delimiter}", file=output)
+          PY
+
+      - name: Build
+        env:
+          VERSION: ${{ steps.metadata.outputs.version }}
+        run: ./gradlew build ${VERSION:+"-Pversion=$VERSION"}
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: PlayPatches-7
+          path: build/libs/*.jar
+          if-no-files-found: error
+
+  publish-github:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: PlayPatches-7
+          path: dist
+
+      - name: Publish to GitHub
+        uses: Kir-Antipov/mc-publish@v3.3
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          github-tag: ${{ github.ref_name }}
+          files: dist/*.jar
+          name: PlayPatches 7 ${{ needs.build.outputs.version }}
+          version: ${{ needs.build.outputs.version }}
+          version-type: ${{ needs.build.outputs.channel }}
+          changelog: ${{ needs.build.outputs.notes }}
+          loaders: forge
+          game-versions: '1.20.1'
+          fail-mode: fail
+
+  publish-modrinth:
+    if: github.event_name == 'push' && github.ref_type == 'tag' && vars.MODRINTH_PROJECT_ID != ''
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: PlayPatches-7
+          path: dist
+
+      - name: Check publishing credentials
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        run: |
+          [[ -n "$MODRINTH_TOKEN" ]] || { echo "Missing MODRINTH_TOKEN"; exit 1; }
+
+      - name: Publish to Modrinth
+        uses: Kir-Antipov/mc-publish@v3.3
+        with:
+          modrinth-id: ${{ vars.MODRINTH_PROJECT_ID }}
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          files: dist/*.jar
+          name: PlayPatches 7 ${{ needs.build.outputs.version }}
+          version: ${{ needs.build.outputs.version }}
+          version-type: ${{ needs.build.outputs.channel }}
+          changelog: ${{ needs.build.outputs.notes }}
+          loaders: forge
+          game-versions: '1.20.1'
+          fail-mode: fail

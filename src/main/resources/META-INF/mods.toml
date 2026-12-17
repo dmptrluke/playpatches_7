@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="playpatches"
+version="${file.jarVersion}"
+displayName="PlayPatches 7"
+authors="Kap"
+description="Fixes and optimisations for PlayPack 7."
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.playpatches]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,76 @@
+## PlayPatches 7 — 0.9.0
+
+### Brewing
+
+- Limit keg transfers to whole servings that fit in the keg and output slot. A keg with 250 mB of beer fills one tankard and leaves the remaining tankards untouched.
+- Fix kegs duplicating portable tanks and losing fluid during transfers.
+
+---
+
+## PlayPatches 7 — 0.8.0
+
+### Combat
+
+- Make Thermal's Alchemical Quiver consume one arrow and 50 mB of potion per infused shot, even with Infinity.
+- Prevent the Alchemical Quiver from accepting Alchemical Amplifiers.
+- Fix Spellblade clearing damage immunity on hits that don't cast a spell.
+
+---
+
+## PlayPatches 7 — 0.7.0
+
+### Monster spawning
+
+- Exclude Quark's Stonelings and Toretoises from spawn rolls above their configured height limits.
+- Exclude Tinkers' Construct Sky Slimes and Ender Slimes from spawn rolls on unsuitable blocks.
+
+---
+
+## PlayPatches 7 — 0.6.0
+
+### World generation
+
+- Restore Quark's Glimmering Weald in parts of Terralith's Deep Caves below Y −16, making the biome reachable for Adventuring Time.
+
+---
+
+## PlayPatches 7 — 0.5.0
+
+### Magic
+
+- Fix the Alchemist's Cauldron discarding excess byproducts. An Ender Pearl now yields two Warp Dust with Mana I and four with Mana II.
+
+---
+
+## PlayPatches 7 — 0.4.0
+
+### Performance
+
+- Skip Mekanism's radiation source search when there are no sources.
+- Send Flight Lib movement keys on login, respawn and dimension changes, then only when the keys change.
+
+---
+
+## PlayPatches 7 — 0.3.0
+
+### Performance
+
+- Skip Windswept's ice lantern search when block light is too low to melt snow.
+- Check equipment for Allurement's Reforming enchantment only on ticks when it can repair an item.
+- Update the Autumnity snail shell chestplate's knockback resistance only when the bonus needs adding or removing.
+
+---
+
+## PlayPatches 7 — 0.2.0
+
+### Resource packs
+
+- Index client assets in ZIP resource packs by namespace to avoid repeated archive scans.
+
+---
+
+## PlayPatches 7 — 0.1.0
+
+### Rendering
+
+- Use Mantle's fallback fluid shader while an Oculus shader pack is active so fluids remain visible in Tinkers' Construct smelteries.
