@@ -10,9 +10,11 @@
     "CaveCreeperSpawnsMixin",
     "CaveModulesMixin",
     "ChemicalMachineUpgradesMixin",
+    "DrawerItemHandlerMixin",
     "EveryCompatWoodworksMixin",
     "FluidContainerItemAugmentableMixin",
     "FusionReactorMultiblockDataMixin",
+    "ItemHandlerHelperMixin",
     "KegBlockEntityMixin",
     "KegPouringRecipeAccessor",
     "MerchantOfferMixin",
@@ -24,6 +26,7 @@
     "SpellbladeModifierMixin",
     "ToolAttackContextMixin",
     "TurbineMultiblockDataMixin",
+    "VanillaInventoryCodeHooksMixin",
     "WindsweptSnowLayerMixin"
   ],
   "client": [

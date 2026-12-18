@@ -36,6 +36,7 @@ dependencies {
     compileOnly fg.deobf('maven.modrinth:mekanism:uxe1WQp4')
     compileOnly fg.deobf('maven.modrinth:oculus:iQ1SwGc3')
     compileOnly fg.deobf('maven.modrinth:quark:DijQLauD')
+    compileOnly fg.deobf('maven.modrinth:storagedrawers:53npfO5m')
     compileOnly fg.deobf('maven.modrinth:tinkers-construct:Fv0zTUuh')
 
     // Compile against the Flight Lib version bundled with Create Jetpack.

@@ -62,6 +62,10 @@ Mantle uses its fallback fluid shader while an Oculus shader pack is active. Thi
 
 ## Optimisations
 
+### Storage Drawers
+
+When a drawer controller rejects an entire stack, Forge inventory insertion and hoppers skip the second search through individual drawers. Partial transfers and direct slot access keep their usual behaviour.
+
 ### ZIP resource pack loading
 
 PlayPatches indexes client assets by namespace so Minecraft can list them without scanning the entire ZIP each time. The index preserves entry order and clears when the pack closes.

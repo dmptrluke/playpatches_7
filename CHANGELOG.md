@@ -1,3 +1,12 @@
+## PlayPatches 7 — 0.17.0
+
+### Storage Drawers
+
+- Skip redundant suspension checks on drawer controllers. Keep suspension checks on individual drawers.
+- Avoid scanning individual drawers after the controller rejects a transfer from a hopper or Forge's standard insertion helper. Preserve partial transfers and targeted slot access.
+
+---
+
 ## PlayPatches 7 — 0.16.0
 
 ### Mekanism
