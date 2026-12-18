@@ -18,6 +18,7 @@
     "PotionQuiverAccessor",
     "PotionQuiverItemWrapperMixin",
     "RadiationManagerMixin",
+    "SellingBinCurrencyMixin",
     "SpellbladeModifierMixin",
     "ToolAttackContextMixin",
     "WindsweptSnowLayerMixin"

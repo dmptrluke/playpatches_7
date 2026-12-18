@@ -1,3 +1,11 @@
+## PlayPatches 7 — 0.14.0
+
+### Fishing
+
+- Require Starcatcher catch data when selling fish through the Selling Bin.
+
+---
+
 ## PlayPatches 7 — 0.13.1
 
 ### Trading

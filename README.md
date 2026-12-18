@@ -4,6 +4,10 @@ Fixes and optimisations for [PlayPack 7](https://modrinth.com/modpack/playpack-7
 
 ## Fixes
 
+### Selling Bin
+
+Fish must carry Starcatcher’s catch data to sell. This keeps ordinary mob drops and automated catches from Thermal’s Aquatic Entangler out of the bin.
+
 ### Trading
 
 Combined discounts can reduce the first payment to half its normal price, rounded up. A trade for five emeralds costs at least three. The second payment and the items received stay the same.
