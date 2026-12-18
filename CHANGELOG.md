@@ -1,3 +1,13 @@
+## PlayPatches 7 — 0.16.0
+
+### Mekanism
+
+- Reduce Industrial Turbine power output by 95%. Keep steam throughput and water recovery unchanged.
+- Limit Fusion Reactors to 120 mB/t of D-T fuel, including premixed fuel.
+- Limit Chemical Infusers, Chemical Washers, Isotopic Centrifuges, Pigment Mixers and Rotary Condensentrators to 128 operations per tick at maximum speed. Reduce the energy cost per operation from 10× to 2× base cost with all Speed and Energy upgrades.
+
+---
+
 ## PlayPatches 7 — 0.15.0
 
 ### EMI and JEI

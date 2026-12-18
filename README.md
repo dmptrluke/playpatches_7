@@ -4,6 +4,16 @@ Fixes and optimisations for [PlayPack 7](https://modrinth.com/modpack/playpack-7
 
 ## Fixes
 
+### Mekanism nuclear power
+
+Industrial Turbines generate 5% of their usual electricity per mB of steam. Steam flow limits, water recovery and reactor heat output stay the same.
+
+Fusion Reactors burn up to 120 mB of D-T fuel per tick, including premixed fuel. The reactor keeps surplus fuel in its tank.
+
+### Mekanism chemical processing
+
+Chemical Infusers, Chemical Washers, Isotopic Centrifuges, Pigment Mixers and Rotary Condensentrators process up to 128 operations per tick with eight Speed upgrades. With eight Energy upgrades as well, each operation costs twice its base energy.
+
 ### Selling Bin
 
 Fish must carry Starcatcher’s catch data to sell. This keeps ordinary mob drops and automated catches from Thermal’s Aquatic Entangler out of the bin.

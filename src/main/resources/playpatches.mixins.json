@@ -9,8 +9,10 @@
     "AutumnityEventsMixin",
     "CaveCreeperSpawnsMixin",
     "CaveModulesMixin",
+    "ChemicalMachineUpgradesMixin",
     "EveryCompatWoodworksMixin",
     "FluidContainerItemAugmentableMixin",
+    "FusionReactorMultiblockDataMixin",
     "KegBlockEntityMixin",
     "KegPouringRecipeAccessor",
     "MerchantOfferMixin",
@@ -21,6 +23,7 @@
     "SellingBinCurrencyMixin",
     "SpellbladeModifierMixin",
     "ToolAttackContextMixin",
+    "TurbineMultiblockDataMixin",
     "WindsweptSnowLayerMixin"
   ],
   "client": [
