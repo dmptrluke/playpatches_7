@@ -30,6 +30,8 @@ dependencies {
     compileOnly 'com.github.bawnorton.mixinsquared:mixinsquared-common:0.3.9'
     compileOnly fg.deobf('maven.modrinth:allurement:qc1hOxYD')
     compileOnly fg.deobf('maven.modrinth:autumnity:F0pPtIPH')
+    compileOnly fg.deobf('maven.modrinth:emi:Axuu9I9R')
+    compileOnly fg.deobf('maven.modrinth:jei:8v3RFqan')
     compileOnly fg.deobf('maven.modrinth:mantle:WWRIIbP8')
     compileOnly fg.deobf('maven.modrinth:mekanism:uxe1WQp4')
     compileOnly fg.deobf('maven.modrinth:oculus:iQ1SwGc3')

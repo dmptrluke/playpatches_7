@@ -1,3 +1,14 @@
+## PlayPatches 7 — 0.15.0
+
+### EMI and JEI
+
+- Restore Create’s potion filling and draining recipes in EMI.
+- Restore missing Tinkers’ Construct recipes, smeltery details and casting tooltips.
+- Fix JEI recipe transfers in EMI, including tool assembly at the Tinker Station.
+- Prevent a tooltip error when leaving a world.
+
+---
+
 ## PlayPatches 7 — 0.14.0
 
 ### Fishing

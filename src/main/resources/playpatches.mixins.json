@@ -26,6 +26,11 @@
   "client": [
     "client.ControlSenderMixin",
     "client.FilePackResourcesMixin",
+    "client.JeiRecipeLayoutAccessor",
+    "client.JemiPluginMixin",
+    "client.JemiRecipeMixin",
+    "client.JemiRecipeSlotMixin",
+    "client.JemiUtilMixin",
     "client.MantleShadersMixin",
     "client.ResourcePackSpriteMixin"
   ],
