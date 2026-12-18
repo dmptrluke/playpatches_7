@@ -13,6 +13,7 @@
     "FluidContainerItemAugmentableMixin",
     "KegBlockEntityMixin",
     "KegPouringRecipeAccessor",
+    "MerchantOfferMixin",
     "PlatformDependentIngredientMixin",
     "PotionQuiverAccessor",
     "PotionQuiverItemWrapperMixin",

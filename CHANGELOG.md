@@ -1,3 +1,12 @@
+## PlayPatches 7 — 0.13.1
+
+### Trading
+
+- Cap combined trade discounts at 50%, rounding the payment up.
+- Reduce the master Bard’s payment for a diamond from eight emeralds to one.
+
+---
+
 ## PlayPatches 7 — 0.13.0
 
 ### Crafting
