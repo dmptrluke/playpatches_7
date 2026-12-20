@@ -1,3 +1,13 @@
+## PlayPatches 7 — 0.21.0
+
+### Automated mining
+
+- Slow the Digital Miner to 30 seconds per block, or 10 seconds with eight Speed upgrades.
+- Require two minutes per diamond ore at every speed.
+- Disable Quarry and Void Shape Cards in the RFTools Builder.
+
+---
+
 ## PlayPatches 7 — 0.20.0
 
 ### Equipment

@@ -10,6 +10,12 @@ Shift-clicking a crafting, trading, stonecutting or sawmill result requires room
 
 Create Packagers require space for the entire package in Storage Drawers, even with a Void Upgrade. Prime a compacting drawer with one item before sending several forms of that material in a single package.
 
+### Automated mining
+
+The Digital Miner takes 30 seconds per block. Each Speed upgrade saves 2.5 seconds. Diamond ore always takes two minutes. The miner draws its usual energy per block during the final ticks and pauses without power.
+
+RFTools Builders reject Quarry and Void Shape Cards, including cards already installed.
+
 ### Power
 
 Powah Magmators and Furnators both yield 100,000 FE per lava bucket in PlayPack. Magmators save unused fuel separately from stored power. Thermal machines pause when short of energy and resume when the buffer recovers.
