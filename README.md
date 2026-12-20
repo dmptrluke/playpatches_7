@@ -18,6 +18,10 @@ Powah Magmators and Furnators both yield 100,000 FE per lava bucket in PlayPack.
 
 Rage caps at 50 stacks. Target dummies grant neither Rage stacks nor shared experience from the Rage Glove or Arrow Quiver. Mob XP uses the player's multiplier once. Sleep Tight’s Invigorated kill handler is disabled to prevent duplicate kill statistics.
 
+### Equipment on death
+
+With Mantle installed, players keep equipped armour and items tagged `playpack:keep_on_death` in the first two hotbar slots. Curse of Vanishing still applies.
+
 ### EMI controls
 
 Players with permission level 2 or higher can toggle EMI cheat mode, switch between Creative and Survival and change the weather from the inventory. Right-click the weather button for a thunderstorm. The cheat mode override lasts for the current connection.

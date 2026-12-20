@@ -28,6 +28,7 @@
     "MerchantOfferMixin",
     "MobExperienceMixin",
     "PlatformDependentIngredientMixin",
+    "PlayerDeathMixin",
     "PotionQuiverAccessor",
     "PotionQuiverItemWrapperMixin",
     "QuiverExperienceMixin",

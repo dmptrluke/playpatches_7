@@ -1,3 +1,11 @@
+## PlayPatches 7 — 0.20.0
+
+### Equipment
+
+- Keep equipped armour and eligible tools and weapons in the first two hotbar slots on death.
+
+---
+
 ## PlayPatches 7 — 0.19.0
 
 ### Inventories and quests
