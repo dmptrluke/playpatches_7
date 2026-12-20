@@ -51,6 +51,7 @@
   ],
   "client": [
     "client.ControlSenderMixin",
+    "client.DefaultOptionsInitializerMixin",
     "client.EmiApiMixin",
     "client.EmiScreenManagerMixin",
     "client.FilePackResourcesMixin",
@@ -61,6 +62,7 @@
     "client.JemiRecipeSlotMixin",
     "client.JemiUtilMixin",
     "client.MantleShadersMixin",
+    "client.OptionsMixin",
     "client.QuestInventoryMixin",
     "client.QuestRecipeMixin",
     "client.ResourcePackSpriteMixin"

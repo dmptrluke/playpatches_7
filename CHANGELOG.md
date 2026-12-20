@@ -1,3 +1,11 @@
+## PlayPatches 7 — 0.21.1
+
+### Controls
+
+- Keep keybindings local to each PlayPack instance so launcher sync cannot override them.
+
+---
+
 ## PlayPatches 7 — 0.21.0
 
 ### Automated mining

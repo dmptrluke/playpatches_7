@@ -4,6 +4,10 @@ Fixes and optimisations for [PlayPack 7](https://modrinth.com/modpack/playpack-7
 
 ## Fixes
 
+### Keybindings
+
+Minecraft and Forge keybindings are saved in `keybindings.txt` beside `options.txt`. Default Options uses the local file to recognise player changes. Launcher-synced bindings stay in `options.txt` and have no effect in PlayPack. The first launch without a local file uses pack defaults.
+
 ### Crafting and storage
 
 Shift-clicking a crafting, trading, stonecutting or sawmill result requires room for the whole batch. Opening quests from the inventory returns crafting inputs. Returning from EMI or the Field Guide keeps the crafting result visible.
