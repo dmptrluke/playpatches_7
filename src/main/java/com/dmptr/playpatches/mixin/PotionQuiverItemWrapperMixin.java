@@ -7,6 +7,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Pseudo
@@ -23,5 +24,11 @@ abstract class PotionQuiverItemWrapperMixin implements IFluidHandlerItem {
                 && getFluidInTank(0).getAmount() >= quiver.playpatches$fluidPerUse()) {
             cir.setReturnValue(false);
         }
+    }
+
+    @ModifyArg(method = "onArrowLoosed", index = 0, at = @At(value = "INVOKE",
+        target = "Lcofh/thermal/innovation/common/item/PotionQuiverItem$PotionQuiverItemWrapper;drain(ILnet/minecraftforge/fluids/capability/IFluidHandler$FluidAction;)Lnet/minecraftforge/fluids/FluidStack;"))
+    private int playpatches$requireFullDose(int amount) {
+        return getFluidInTank(0).getAmount() >= amount ? amount : 0;
     }
 }

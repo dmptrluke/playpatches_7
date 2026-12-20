@@ -29,7 +29,17 @@ dependencies {
     minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
     compileOnly 'com.github.bawnorton.mixinsquared:mixinsquared-common:0.3.9'
     compileOnly fg.deobf('maven.modrinth:allurement:qc1hOxYD')
+    compileOnly fg.deobf('maven.modrinth:architectury-api:1MKTLiiG')
+    compileOnly fg.deobf('maven.modrinth:brewin-and-chewin:9myDFPCD')
     compileOnly fg.deobf('maven.modrinth:autumnity:F0pPtIPH')
+    compileOnly fg.deobf('maven.modrinth:cofh-core:kglS53Hd')
+    compileOnly fg.deobf('maven.modrinth:create:8amzvn9x')
+    compileOnly fg.deobf('maven.modrinth:curios:IPQlZkz1')
+    compileOnly fg.deobf('maven.modrinth:irons-spells-n-spellbooks:cBUZsds9')
+    compileOnly fg.deobf('maven.modrinth:powah:xDOvxyqP')
+    compileOnly fg.deobf('maven.modrinth:thermal-innovation:pzbezfsE')
+    compileOnly fg.deobf('maven.modrinth:fastworkbench:ymC5ORfn')
+    compileOnly 'io.github.llamalad7:mixinextras-common:0.5.5'
     compileOnly fg.deobf('maven.modrinth:emi:Axuu9I9R')
     compileOnly fg.deobf('maven.modrinth:jei:8v3RFqan')
     compileOnly fg.deobf('maven.modrinth:mantle:WWRIIbP8')

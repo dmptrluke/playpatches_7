@@ -1,0 +1,11 @@
+{
+  "playpatches.scroll.inscribe": "Inscribe this scroll in a spellbook before casting.",
+  "playpatches.spellbook.conversion": "Only unmodified books can be converted. Remove all spells at an Inscription Table first.",
+  "playpatches.cheats.on": "Cheat Mode: On",
+  "playpatches.cheats.off": "Cheat Mode: Off",
+  "playpatches.creative": "Switch to Creative",
+  "playpatches.survival": "Switch to Survival",
+  "playpatches.clear": "Left-click to clear the weather",
+  "playpatches.rain": "Left-click for rain",
+  "playpatches.thunder": "Right-click for a thunderstorm"
+}

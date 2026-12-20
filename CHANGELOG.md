@@ -1,3 +1,43 @@
+## PlayPatches 7 — 0.19.0
+
+### Inventories and quests
+
+- Require room for a complete result when shift-clicking crafts, trades and cuts.
+- Check shared drawer capacity before unpacking Create packages.
+- Return crafting inputs when opening quests and keep results visible after closing EMI or the Field Guide.
+- Match quest recipes to the requested EMI category.
+
+### Combat and magic
+
+- Cap Rage at 50 stacks and prevent practice hits from granting Rage Glove and Arrow Quiver progression.
+- Correct mob XP scaling and disable Sleep Tight’s duplicate kill processing.
+- Initialise Slimy Spellbooks with six slots and require a plain, empty Diamond Spell Book for casting.
+- Fix Spellblade casting with Overslime and consume one Mana dose per cauldron craft.
+- Clarify scroll and spellbook requirements.
+
+### Machines and trading
+
+- Preserve Magmator fuel across chunk reloads and support the full generation rate.
+- Match Furnator lava yield to the Magmator and pause Thermal machines during power shortages.
+- Preserve potion types in kegs and excess fluid after removing capacity upgrades.
+- Limit Alchemical Infusers to one Amplifier and require a full dose for infused arrows.
+- Prevent duplicate Disenchantment Dynamo recipes after reloads.
+- Replace the Beekeeper’s shears trade with six honeycomb per emerald.
+
+---
+
+## PlayPatches 7 — 0.18.0
+
+### EMI
+
+- Add operator controls for cheat mode, game mode and weather.
+
+### Village loot
+
+- Add a configurable loot modifier to reduce chest contents while retaining at least one stack in non-empty chests.
+
+---
+
 ## PlayPatches 7 — 0.17.0
 
 ### Storage Drawers
