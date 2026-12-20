@@ -1,3 +1,18 @@
+## PlayPatches 7 — 0.23.0
+
+### Relics
+
+- Fix Ice Breaker grip and Roller Skates movement on slippery blocks.
+- Restore separate rendering for Stun and Vanishing.
+
+### Mob performance
+
+- Skip Relics movement checks for non-players and Yak Pants checks without a living mount.
+- Check sprinkler mist for extinguishing only when the fire timer is positive.
+- Check mob griefing permissions when the block search cooldown expires.
+
+---
+
 ## PlayPatches 7 — 0.22.0
 
 ### Mobs

@@ -39,6 +39,9 @@
     "QuiverExperienceMixin",
     "RadiationManagerMixin",
     "RageGloveMixin",
+    "RelicsEntityMixin",
+    "RelicsLivingEntityMixin",
+    "RemoveBlockGoalMixin",
     "SellingBinCurrencyMixin",
     "ShapeCardItemMixin",
     "SleepTightKillMixin",
@@ -46,6 +49,7 @@
     "SpellbladeModifierMixin",
     "SpellbladeWearMixin",
     "SpellbookCastingMixin",
+    "SprinklerMixin",
     "ThermalEnergyAccessor",
     "ThermalMachineMixin",
     "TinkerHeadVisibilityMixin",
@@ -53,7 +57,8 @@
     "TurbineMultiblockDataMixin",
     "VanillaInventoryCodeHooksMixin",
     "WindsweptSnowBootsMixin",
-    "WindsweptSnowLayerMixin"
+    "WindsweptSnowLayerMixin",
+    "YakPantsMixin"
   ],
   "client": [
     "client.ControlSenderMixin",

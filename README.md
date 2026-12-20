@@ -30,6 +30,10 @@ Rage caps at 50 stacks. Target dummies grant neither Rage stacks nor shared expe
 
 Only players defer damage with Tipsy or gain attack speed from Raging. Both effects still work for players fighting mobs.
 
+### Relics
+
+Ice Breaker boots prevent slipping on ice. Roller Skates keep their glide. The Stun indicator and Vanishing effect render independently.
+
 ### Equipment on death
 
 With Mantle installed, players keep equipped armour and items tagged `playpack:keep_on_death` in the first two hotbar slots. Curse of Vanishing still applies.
@@ -128,10 +132,17 @@ PlayPack disables Glares, so PlayPatches skips their spawn searches. Rascal sear
 
 PlayPatches excludes Quark’s Stonelings and Toretoises from spawn rolls above their configured height limits. Sky Slimes and Ender Slimes from Tinkers’ Construct remain eligible only on suitable blocks. Spawn weights, group sizes and mob caps stay unchanged.
 
+### Block removal
+
+Mobs count down their block search cooldown even inside protected claims. They still check mob griefing and claim permissions before each search.
+
 ### Other optimisations
 
 | Mod | Optimisation |
 | --- | --- |
+| Relics | Runs fluid walking, friction and ground speed checks only for players. |
+| Slice & Dice | Checks sprinkler mist for extinguishing only when the fire timer is positive. Negative ignition immunity timers stay intact. |
+| Environmental | Checks for Yak Pants only when riding a living mount. |
 | Windswept | Checks for snow boot particles only on the client. Skips the ice lantern search when block light is too low to melt snow. Rain can still wash snow away. |
 | Curios | Skips inventory ticks for mobs without Curios slots. |
 | Critters and Companions | Checks pearl necklaces during targeting only for Guardians and Drowned. |
