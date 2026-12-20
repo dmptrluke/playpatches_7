@@ -60,6 +60,7 @@
     "client.JemiPluginMixin",
     "client.JemiRecipeMixin",
     "client.JemiRecipeSlotMixin",
+    "client.JemiSlotWidgetMixin",
     "client.JemiUtilMixin",
     "client.MantleShadersMixin",
     "client.OptionsMixin",

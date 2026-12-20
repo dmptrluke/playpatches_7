@@ -1,3 +1,11 @@
+## PlayPatches 7 — 0.21.2
+
+### Recipes
+
+- Fix rendering errors when hovering over fluids and fuels in Tinkers’ Construct recipes in EMI.
+
+---
+
 ## PlayPatches 7 — 0.21.1
 
 ### Controls
