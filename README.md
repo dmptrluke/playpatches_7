@@ -28,6 +28,8 @@ Powah Magmators and Furnators both yield 100,000 FE per lava bucket in PlayPack.
 
 Rage caps at 50 stacks. Target dummies grant neither Rage stacks nor shared experience from the Rage Glove or Arrow Quiver. Mob XP uses the player's multiplier once. Sleep Tight’s Invigorated kill handler is disabled to prevent duplicate kill statistics.
 
+Only players defer damage with Tipsy or gain attack speed from Raging. Both effects still work for players fighting mobs.
+
 ### Equipment on death
 
 With Mantle installed, players keep equipped armour and items tagged `playpack:keep_on_death` in the first two hotbar slots. Curse of Vanishing still applies.
@@ -120,7 +122,9 @@ PlayPatches indexes client assets by namespace so Minecraft can list them withou
 
 PlayPatches skips item sprites for absent mods in Modded Omelet, Modded Gallery Compat, Standardized Ingots, Banner Pattern Clarity and RFTools Reworked. It also skips block sprites for absent RFTools modules. The filter matches ZIP and folder names by prefix.
 
-### Monster spawning
+### Natural spawning
+
+PlayPack disables Glares, so PlayPatches skips their spawn searches. Rascal searches start only in chunks that reference a mineshaft, including YUNG’s variants. This can reduce spawns along mineshaft edges.
 
 PlayPatches excludes Quark’s Stonelings and Toretoises from spawn rolls above their configured height limits. Sky Slimes and Ender Slimes from Tinkers’ Construct remain eligible only on suitable blocks. Spawn weights, group sizes and mob caps stay unchanged.
 
@@ -128,7 +132,10 @@ PlayPatches excludes Quark’s Stonelings and Toretoises from spawn rolls above 
 
 | Mod | Optimisation |
 | --- | --- |
-| Windswept | Skips the ice lantern search when block light is too low to melt snow. Rain can still wash snow away. |
+| Windswept | Checks for snow boot particles only on the client. Skips the ice lantern search when block light is too low to melt snow. Rain can still wash snow away. |
+| Curios | Skips inventory ticks for mobs without Curios slots. |
+| Critters and Companions | Checks pearl necklaces during targeting only for Guardians and Drowned. |
+| Tinkers’ Construct | Skips the mob head search for ordinary helmets. |
 | Allurement | Checks equipment for Reforming only on ticks when the enchantment can repair an item. |
 | Autumnity | Updates the snail shell chestplate’s knockback resistance only when the bonus changes. |
 | Mekanism | Returns background radiation without searching nearby chunks when there are no radiation sources. |

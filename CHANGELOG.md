@@ -1,3 +1,13 @@
+## PlayPatches 7 — 0.22.0
+
+### Mobs
+
+- Skip Glare spawn searches and limit Rascal searches to chunks that reference mineshafts.
+- Limit Tipsy damage deferral and Raging attack speed bonuses to players.
+- Reduce equipment checks during mob ticks and targeting.
+
+---
+
 ## PlayPatches 7 — 0.21.2
 
 ### Recipes
