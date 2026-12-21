@@ -1,3 +1,11 @@
+## PlayPatches 7 — 0.25.0
+
+### Shader compatibility
+
+- Suspend Sodium Dynamic Lights while an Oculus shader pack is active.
+
+---
+
 ## PlayPatches 7 — 0.24.0
 
 ### Mob performance and behaviour

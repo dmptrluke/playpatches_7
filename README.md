@@ -108,7 +108,9 @@ Desert Creepers in Lost Caves and Snowy Creepers in Frosted Caves use normal mon
 
 The Alchemist’s Cauldron in Iron’s Spells ’n Spellbooks consumes only the first matching dose and drops all byproducts that don’t fit in its output slot. In PlayPack 7, one Ender Pearl yields two Warp Dust with Mana I or four with Mana II.
 
-### Mantle fluid rendering
+### Shader compatibility
+
+Sodium Dynamic Lights switches off while an Oculus shader pack is active. Turning shaders off restores the player's selected lighting mode.
 
 Mantle uses its fallback fluid shader while an Oculus shader pack is active. This keeps fluids visible in Tinkers’ Construct smelteries and temporarily disables Mantle’s fluid fog correction.
 
