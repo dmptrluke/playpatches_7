@@ -32,6 +32,7 @@ dependencies {
     compileOnly fg.deobf('maven.modrinth:architectury-api:1MKTLiiG')
     compileOnly fg.deobf('maven.modrinth:brewin-and-chewin:9myDFPCD')
     compileOnly fg.deobf('maven.modrinth:autumnity:F0pPtIPH')
+    compileOnly fg.deobf('maven.modrinth:blueprint:ZQKDh6gd')
     compileOnly fg.deobf('maven.modrinth:cofh-core:kglS53Hd')
     compileOnly fg.deobf('maven.modrinth:create:8amzvn9x')
     compileOnly fg.deobf('maven.modrinth:curios:IPQlZkz1')

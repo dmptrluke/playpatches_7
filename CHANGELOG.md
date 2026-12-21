@@ -1,3 +1,16 @@
+## PlayPatches 7 — 0.24.0
+
+### Mob performance and behaviour
+
+- Remove Tuff Golem lures and Windswept’s extra animal scare triggers.
+- Limit repeated searches for feeding troughs and check cached troughs on demand.
+- Restrict the Mask of Dishonesty, Feather Cloak and snail shell knockback bonus to players.
+- Disable mob conversion to Chilled alongside PlayPack’s entity tag change.
+- Track Cleaver of Beheading knockback suppression on the victim for one tick.
+- Reuse Mekanism radiation capabilities for non-players.
+
+---
+
 ## PlayPatches 7 — 0.23.0
 
 ### Relics

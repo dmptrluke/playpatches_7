@@ -136,6 +136,18 @@ PlayPatches excludes Quark’s Stonelings and Toretoises from spawn rolls above 
 
 Mobs count down their block search cooldown even inside protected claims. They still check mob griefing and claim permissions before each search.
 
+### Animal behaviour
+
+Tuff Golems no longer lure animals with held food. Animals ignore Windswept’s extra scare triggers. Ordinary panic, player lures and the Lavender Crown still work.
+
+After an unsuccessful feeding trough search, an animal waits 100 game ticks before it can search again. Quark still rolls for discovery and controls feeding, cooldowns and breeding. Each animal checks its own trough before use. Quark reclaims abandoned associations every 20 game ticks while animals are checking troughs.
+
+### Equipment and conversion
+
+The Mask of Dishonesty, Feather Cloak and the snail shell chestplate’s crouching knockback bonus work only for players. The Cleaver of Beheading suppresses knockback on the primary target of a sweep until that target’s next tick.
+
+PlayPack empties the `windswept:convert_to_chilled` tag. Zombies freeze normally in powder snow and no longer convert to Chilled. Naturally spawning Chilled are unaffected. PlayPatches clears saved mob mask, cloak and conversion state on join.
+
 ### Other optimisations
 
 | Mod | Optimisation |
@@ -149,7 +161,7 @@ Mobs count down their block search cooldown even inside protected claims. They s
 | Tinkers’ Construct | Skips the mob head search for ordinary helmets. |
 | Allurement | Checks equipment for Reforming only on ticks when the enchantment can repair an item. |
 | Autumnity | Updates the snail shell chestplate’s knockback resistance only when the bonus changes. |
-| Mekanism | Returns background radiation without searching nearby chunks when there are no radiation sources. |
+| Mekanism | Reuses valid radiation capability handles for non-players. Returns background radiation without searching nearby chunks when there are no radiation sources. |
 | Flight Lib (Create Jetpack) | Sends movement key states on login, respawn and dimension changes, then only when a key changes. Jetpack toggles work as usual. |
 
 ## Building

@@ -2,7 +2,7 @@ package com.dmptr.playpatches.mixin;
 
 import com.teamabnormals.autumnity.core.registry.AutumnityItems;
 import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraftforge.event.entity.living.LivingEvent.LivingTickEvent;
@@ -22,7 +22,11 @@ abstract class AutumnityEventsMixin {
     // Even removing an absent modifier invalidates the cached attribute value.
     @Inject(method = "onSnailShellChestplateSneak", at = @At("HEAD"), cancellable = true)
     private static void playpatches$checkShellBonus(LivingTickEvent event, CallbackInfo ci) {
-        LivingEntity entity = event.getEntity();
+        if (!(event.getEntity() instanceof Player entity)) {
+            ci.cancel();
+            return;
+        }
+
         boolean eligible = entity.isShiftKeyDown()
             && entity.getItemBySlot(EquipmentSlot.CHEST).getItem() == AutumnityItems.SNAIL_SHELL_CHESTPLATE.get();
         if (entity.getAttribute(Attributes.KNOCKBACK_RESISTANCE).hasModifier(KNOCKBACK_MODIFIER) == eligible) {
