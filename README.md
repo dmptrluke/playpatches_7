@@ -146,7 +146,9 @@ After an unsuccessful feeding trough search, an animal waits 100 game ticks befo
 
 ### Equipment and conversion
 
-The Mask of Dishonesty, Feather Cloak and the snail shell chestplate’s crouching knockback bonus work only for players. The Cleaver of Beheading suppresses knockback on the primary target of a sweep until that target’s next tick.
+The Mask of Dishonesty, Feather Cloak and the snail shell chestplate’s crouching knockback bonus work only for players. Only players attract items with Magnetic armour. The temporary Magnetic effect from tools still works on mobs.
+
+The Cleaver of Beheading suppresses knockback on the primary target of a sweep until that target’s next tick.
 
 PlayPack empties the `windswept:convert_to_chilled` tag. Zombies freeze normally in powder snow and no longer convert to Chilled. Naturally spawning Chilled are unaffected. PlayPatches clears saved mob mask, cloak and conversion state on join.
 
@@ -159,6 +161,9 @@ PlayPack empties the `windswept:convert_to_chilled` tag. Zombies freeze normally
 | Environmental | Checks for Yak Pants only when riding a living mount. |
 | Windswept | Checks for snow boot particles only on the client. Skips the ice lantern search when block light is too low to melt snow. Rain can still wash snow away. |
 | Curios | Skips inventory ticks for mobs without Curios slots. |
+| Create | Checks diving boots on mobs only in water. |
+| Atmospheric | Skips damage and amplifier lookups when mobs have no pending healing. |
+| Quark | Checks only pigs for expired golden carrot breeding bonuses. |
 | Critters and Companions | Checks pearl necklaces during targeting only for Guardians and Drowned. |
 | Tinkers’ Construct | Skips the mob head search for ordinary helmets. |
 | Allurement | Checks equipment for Reforming only on ticks when the enchantment can repair an item. |
