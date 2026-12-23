@@ -31,7 +31,8 @@ public final class MemoryWarningScreen extends Screen {
     public static void onOpen(ScreenEvent.Opening event) {
         if (shown || !(event.getNewScreen() instanceof TitleScreen menu)) return;
         shown = true;
-        if (ClientMemory.belowRecommendation() && !Files.exists(DISMISSED)) {
+        if (ClientMemory.belowWarningThreshold() && !Files.exists(DISMISSED)) {
+            GraphicsStartup.deferFirstRun();
             event.setNewScreen(new MemoryWarningScreen(menu));
         }
     }

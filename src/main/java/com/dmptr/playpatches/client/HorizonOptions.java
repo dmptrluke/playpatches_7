@@ -84,6 +84,12 @@ public final class HorizonOptions {
                 + "." + value.name());
     }
 
+    public static void disableDistantTerrain() {
+        Config.Client.Advanced.Debugging.rendererMode.set(EDhApiRendererMode.DISABLED);
+        Config.Common.WorldGenerator.generatorPlan.set(EDhApiGeneratorPlan.DISABLED);
+        Config.Common.WorldGenerator.chunkGeneratorMode.set(EDhApiDistantGeneratorMode.PRE_EXISTING_ONLY);
+    }
+
     private static ResourceLocation id(String name) {
         return ResourceLocation.fromNamespaceAndPath("playpatches", name);
     }

@@ -116,9 +116,11 @@ Embeddium exposes Distant Horizons rendering, distance, quality, CPU load and ge
 
 ### Shader compatibility
 
-Below 8 GiB of maximum Java heap, a warning appears before the main menu. Continue or Escape dismisses it for the session. Delete `config/playpatches-memory-warning.dismissed` to undo “Don’t show again”.
+Below 6 GiB of maximum Java heap, a warning recommends 8 GiB before the main menu. Continue or Escape dismisses it for the session. Delete `config/playpatches-memory-warning.dismissed` to undo “Don’t show again”.
 
-On startup, Sodium Config Presets uses the mid-tier default for high-end GPUs when the maximum Java heap is below 8 GiB. Players can still select any preset manually.
+Only fresh installations select a graphics preset automatically. Below 5 GiB, all GPUs use Performance. From 5 GiB, mid-range and high-end GPUs use Balanced. High-end GPUs switch to Quality at 6 GiB and Shaders Medium at 8 GiB. Quitting from the warning defers selection until the next launch.
+
+Upgrades with local keybindings keep their graphics settings. Distant terrain starts disabled on upgrades from before presets. Players can select any preset manually.
 
 Sodium Config Presets applies Supplemental Patches performance profiles without replacing unrelated shader settings. Full shader snapshots still restore all saved options.
 

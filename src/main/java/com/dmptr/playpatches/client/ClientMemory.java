@@ -16,6 +16,10 @@ public final class ClientMemory {
         return format.format(Runtime.getRuntime().maxMemory() / (double) (1L << 30));
     }
 
+    public static boolean belowWarningThreshold() {
+        return Runtime.getRuntime().maxMemory() < (6L << 30);
+    }
+
     public static boolean belowRecommendation() {
         return Runtime.getRuntime().maxMemory() < ((long) RECOMMENDED_GIB << 30);
     }

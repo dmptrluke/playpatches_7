@@ -1,6 +1,7 @@
 package com.dmptr.playpatches.client;
 
 import com.mojang.logging.LogUtils;
+import net.minecraftforge.fml.loading.FMLPaths;
 
 import java.io.File;
 import java.io.IOException;
@@ -13,6 +14,9 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public final class LocalKeyBindings {
+    // Sample before the first local save, even when a launcher has already created options.txt.
+    static final boolean EXISTED_AT_STARTUP = Files.exists(FMLPaths.GAMEDIR.get().resolve("keybindings.txt"));
+
     private final List<String> synced = new ArrayList<>();
     private final Path path;
     private boolean writable;
