@@ -44,7 +44,7 @@ public final class MemoryWarningScreen extends Screen {
     @Override
     protected void init() {
         var text = Component.translatable("playpatches.memory.message",
-                Runtime.getRuntime().maxMemory() >> 20, ClientMemory.RECOMMENDED_GIB);
+                ClientMemory.allocatedGiB(), ClientMemory.RECOMMENDED_GIB);
         message = MultiLineLabel.create(font, text, Math.min(340, width - 32));
         top = (height - 84 - message.getLineCount() * 12) / 2;
         int y = top + 40 + message.getLineCount() * 12;

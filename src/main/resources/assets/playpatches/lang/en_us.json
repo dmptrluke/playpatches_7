@@ -1,6 +1,6 @@
 {
   "playpatches.memory.title": "Low memory allocation",
-  "playpatches.memory.message": "Minecraft has a memory limit of %s MB. PlayPack 7 recommends at least %s GB to reduce stuttering and crashes.\n\nYou can change the memory limit in your launcher and restart Minecraft.",
+  "playpatches.memory.message": "You have allocated %s GB of RAM to Minecraft. This pack recommends at least %s GB.\n\nYou can change this in your launcher settings.",
   "playpatches.memory.continue": "Continue",
   "playpatches.memory.dismiss": "Don’t show again",
   "playpatches.horizons.terrain": "Distant terrain",
