@@ -79,6 +79,8 @@
   "client": [
     "client.ControlSenderMixin",
     "client.DefaultOptionsInitializerMixin",
+    "client.DhClientWorldMixin",
+    "client.DhSharedApiMixin",
     "client.DynamicLightsConfigMixin",
     "client.EmiApiMixin",
     "client.EmiScreenManagerMixin",

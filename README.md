@@ -112,6 +112,8 @@ The Alchemist’s Cauldron in Iron’s Spells ’n Spellbooks consumes only the 
 
 ### Distant Horizons
 
+Send the multiplayer handshake after DH starts its network worker so early server replies reach the client.
+
 Embeddium exposes Distant Horizons rendering, distance, quality, CPU load and generation settings to Sodium Config Presets. Turning off both rendering and distant generation also pauses local terrain updates and server synchronisation. Turning either back on restores the player's sync settings.
 
 ### Shader compatibility
