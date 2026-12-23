@@ -70,6 +70,7 @@
     "TroughSearchMixin",
     "TurbineMultiblockDataMixin",
     "VanillaInventoryCodeHooksMixin",
+    "VillagerBrainMixin",
     "WindsweptEntityEventsMixin",
     "WindsweptSnowBootsMixin",
     "WindsweptSnowLayerMixin",

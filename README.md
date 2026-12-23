@@ -62,6 +62,8 @@ Fish must carry Starcatcher’s catch data to sell. This keeps ordinary mob drop
 
 ### Trading
 
+Confined villagers run their AI every tick while aware of a hostile, panicking or remembering a nearby iron golem. This keeps golem summoning and its cooldown on the normal schedule.
+
 Combined discounts can reduce the first payment to half its normal price, rounded up. A trade for five emeralds costs at least three. The second payment and the items received stay the same.
 
 Master Bards in Re-Etched pay one emerald per diamond, matching vanilla smiths. This prevents players from buying equipment at base prices and selling the recovered diamonds for a profit.
