@@ -116,6 +116,10 @@ Embeddium exposes Distant Horizons rendering, distance, quality, CPU load and ge
 
 ### Shader compatibility
 
+Below 8 GiB of maximum Java heap, a warning appears before the main menu. Continue or Escape dismisses it for the session. Delete `config/playpatches-memory-warning.dismissed` to undo “Don’t show again”.
+
+On startup, Sodium Config Presets uses the mid-tier default for high-end GPUs when the maximum Java heap is below 8 GiB. Players can still select any preset manually.
+
 Sodium Config Presets applies Supplemental Patches performance profiles without replacing unrelated shader settings. Full shader snapshots still restore all saved options.
 
 Sodium Dynamic Lights switches off while an Oculus shader pack is active. Turning shaders off restores the player's selected lighting mode.

@@ -1,4 +1,8 @@
 {
+  "playpatches.memory.title": "Low memory allocation",
+  "playpatches.memory.message": "Minecraft has a memory limit of %s MB. PlayPack 7 recommends at least %s GB to reduce stuttering and crashes.\n\nYou can change the memory limit in your launcher and restart Minecraft.",
+  "playpatches.memory.continue": "Continue",
+  "playpatches.memory.dismiss": "Don’t show again",
   "playpatches.horizons.terrain": "Distant terrain",
   "playpatches.horizons.rendering": "Render distant terrain",
   "playpatches.horizons.rendering.tooltip": "Draw simplified terrain beyond Minecraft's render distance.",

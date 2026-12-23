@@ -93,6 +93,7 @@
     "client.JemiUtilMixin",
     "client.MantleShadersMixin",
     "client.OptionsMixin",
+    "client.PresetStartupMixin",
     "client.PresetMixin",
     "client.QuestInventoryMixin",
     "client.QuestRecipeMixin",
