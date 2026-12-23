@@ -110,7 +110,13 @@ Desert Creepers in Lost Caves and Snowy Creepers in Frosted Caves use normal mon
 
 The Alchemist’s Cauldron in Iron’s Spells ’n Spellbooks consumes only the first matching dose and drops all byproducts that don’t fit in its output slot. In PlayPack 7, one Ender Pearl yields two Warp Dust with Mana I or four with Mana II.
 
+### Distant Horizons
+
+Embeddium exposes Distant Horizons rendering, distance, quality, CPU load and generation settings to Sodium Config Presets. Turning off both rendering and distant generation also pauses local terrain updates and server synchronisation. Turning either back on restores the player's sync settings.
+
 ### Shader compatibility
+
+Sodium Config Presets applies Supplemental Patches performance profiles without replacing unrelated shader settings. Full shader snapshots still restore all saved options.
 
 Sodium Dynamic Lights switches off while an Oculus shader pack is active. Turning shaders off restores the player's selected lighting mode.
 

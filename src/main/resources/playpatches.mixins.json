@@ -84,6 +84,7 @@
     "client.EmiScreenManagerMixin",
     "client.FilePackResourcesMixin",
     "client.InventoryReturnMixin",
+    "client.IrisBridgeMixin",
     "client.JeiRecipeLayoutAccessor",
     "client.JemiPluginMixin",
     "client.JemiRecipeMixin",
@@ -92,6 +93,7 @@
     "client.JemiUtilMixin",
     "client.MantleShadersMixin",
     "client.OptionsMixin",
+    "client.PresetMixin",
     "client.QuestInventoryMixin",
     "client.QuestRecipeMixin",
     "client.ResourcePackSpriteMixin"

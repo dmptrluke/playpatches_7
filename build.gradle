@@ -36,6 +36,8 @@ dependencies {
     compileOnly fg.deobf('maven.modrinth:cofh-core:kglS53Hd')
     compileOnly fg.deobf('maven.modrinth:create:8amzvn9x')
     compileOnly fg.deobf('maven.modrinth:curios:IPQlZkz1')
+    compileOnly 'maven.modrinth:distanthorizons:OyenP0BB'
+    compileOnly fg.deobf('maven.modrinth:sodium-options-api:idcTtQy2')
     compileOnly fg.deobf('maven.modrinth:irons-spells-n-spellbooks:cBUZsds9')
     compileOnly fg.deobf('maven.modrinth:powah:xDOvxyqP')
     compileOnly fg.deobf('maven.modrinth:thermal-innovation:pzbezfsE')
